@@ -1,0 +1,6 @@
+{
+  "name": "South Village — Laporan Sistem Ekonomi",
+  "description": "Laporan sistem ekonomi Place South Village (Roblox Studio): harga Item Shop, Ores Buyer, simulasi fluktuasi GoldLines, peluang tambang dan smelter, serta catatan temuan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
